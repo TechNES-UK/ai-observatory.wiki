@@ -14,6 +14,9 @@ Material that is useful, but has not yet been added to any existing category
 ## ISO/ANSI
 [ISO Standards on AI](https://www.iso.org/committee/6794475.html). Index page of the ISO standards on Artificial Intelligence. These are standards documents rather than guidance, per se, but there is obviously significant overlap. Note that you currently have to pay a not-insignificant sum of money to fully access these standards. 
 
+## AI Watch
+[Homepage](https://ai-watch.ec.europa.eu/index_en). EU Observatory on the state of AI in the EU. Very similar to what we're doing here. Not much material at the moment. 
+
 # Legal
 As relevant to the state of AI Guidance
 ## EU Artificial Intelligence Act
