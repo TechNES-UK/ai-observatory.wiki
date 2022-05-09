@@ -6,7 +6,7 @@ Assembling material relevant to "best practices" in AI
 ## How can I contribute
 We're really in need of two things: Relevant material and organisation.
 
-If you have useful material to add, look at the [index](https://github.com/TechNES-UK/ai-observatory/wiki/Index) page. If you do add anything, please add a short, succinct description alongside it, describing what it is and why it is relevant.
+If you have useful material to add, look at the [index](https://github.com/TechNES-UK/ai-observatory/wiki/Index) page. If you do add anything, please add a short, succinct description alongside it. Describing what it is, why it is relevant, and any useful details.
 
 Otherwise, the most helpful thing to do will to go through other peoples contributions, and try and
 * Group any unorganised material with similar material
