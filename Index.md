@@ -1,5 +1,5 @@
 # Index
-Index page for observatory material. Currently, this is split into subsections for different material. The intention long term is that these subsections will link to other pages. 
+Index page for observatory material. Currently, this is split into subsections for different material. The intention long term is that these subsections will link to other pages. To edit this page, click the "edit bottom" above and to the right of this page
 
 # Unsorted material
 Material that is useful, but has not yet been added to any existing category
