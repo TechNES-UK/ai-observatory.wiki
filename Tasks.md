@@ -12,6 +12,6 @@ If you pick up a task, move it from open to in progress. If you finish a task, m
 Write up summary of the proposed EU Artificial Intelligence Act. The current proposal is a huge, exhaustive document ([see here](https://github.com/TechNES-UK/ai-observatory/wiki/Index#eu-artificial-intelligence-act)). A short one page summary of the important points would be very useful. **Contact:** *William Jones(william.jones@embecosm.com)*
 .
 
-## Finished
+## In progress
 
 ## Closed
