@@ -13,5 +13,5 @@ A short pdf (35 pages) detailing a high level view of the current state and futu
 ***
 [UKRI LinkedIn Post on AI observatory](https://www.linkedin.com/company/uk-research-innovation/?trk=nav_type_overview)
 
-A Linkedin Post desribing UKRIs intention to launch an online tool to map UK's AI capabilities and bring different parties (academia, industry etc) in contact in the neat future.
+A Linkedin Post describing UKRIs intention to launch an online tool to map UK's AI capabilities and bring different parties (academia, industry etc) in contact in the neat future.
 
