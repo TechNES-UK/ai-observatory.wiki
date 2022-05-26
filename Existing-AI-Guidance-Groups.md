@@ -22,6 +22,10 @@ The ICO provides [guidance](https://ico.org.uk/for-organisations/guide-to-data-p
 
 ## Standards bodies
 
+### British Standards Institute (BSI)
+
+The BSI has has [activities around AI](https://www.bsigroup.com/en-GB/about-bsi/uk-national-standards-body/news/april-2019---bsis-activities-on-artificial-intelligence-ai/) since 2019.  There are a large number of [initiatives in progress](https://standardsdevelopment.bsigroup.com/committees/50281655).  As of 26 May 2022, there were 44 standards in progress and 10 approved standards.  It is worth noting that of the 44 standards in progress all but 2 were at the "proposal" stage.
+
 ### ISO/ANSI
 [ISO Standards on AI](https://www.iso.org/committee/6794475.html). Index page of the ISO standards on Artificial Intelligence. These are standards documents rather than guidance, per se, but there is obviously significant overlap. Note that you currently have to pay a not-insignificant sum of money to fully access these standards. 
 
