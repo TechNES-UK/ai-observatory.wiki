@@ -7,9 +7,9 @@ In Lilian Edward's expert opinion report [Regulating Ai in Europe: Four problems
 
 # **News articles**
 
-* [Opinions about AI vary depending on countries’ level of economic development](https://www.ipsos.com/en/global-opinions-about-ai-january-2022) 
+* [Opinions about AI vary depending on countries’ level of economic development](https://www.ipsos.com/en/global-opinions-about-ai-january-2022) In this Ipsos survey for the [World Economic Forum](https://www.weforum.org/) in which participated people from 28 different countries it was found that there is a mix of positive feelings and concerns about AI’s impact on people’s lives. Interestingly the survey highlights a clear divide between high-income and emerging countries in attitudes toward AI. Citizens from emerging countries are significantly more likely than those from more economically developed countries to report being knowledgeable about AI, to trust companies that use AI, and to have a positive outlook on the impact of AI-powered products and services in their life.
 
-* The article published in Harvard Business Review [The Secret to AI Is People](https://hbr.org/2020/08/the-secret-to-ai-is-people)
+* [The Secret to AI Is People](https://hbr.org/2020/08/the-secret-to-ai-is-people) In this article published in Harvard Business Review the authors present the results of their five year multistage study on how leaders can get the most out of AI. The secret to making this work, they found, is the business model itself, where machines and humans are integrated to complement each other. They developed the so-called Four I model, standing for intentionality, integration, implementation, and indication, which creates environments for humans and machines to make the most of one another.
 
 
 # **Scientific Publications**
