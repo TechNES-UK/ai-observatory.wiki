@@ -8,7 +8,7 @@ This Wiki's purpose is to assemble material relevant to best practice in AI for 
 * [People and AI](https://github.com/TechNES-UK/ai-observatory/wiki/People-and-AI)
 * [Privacy, Security and Safety](https://github.com/TechNES-UK/ai-observatory/wiki/Privacy,-Security-and-Safety)
 * [Legal and Ethics](https://github.com/TechNES-UK/ai-observatory/wiki/Legal-and-Ethics)
-* [AI Events and Conferences] (https://github.com/TechNES-UK/ai-observatory/wiki/Events-and-Conferences)
+* [AI Events and Conferences](https://github.com/TechNES-UK/ai-observatory/wiki/Events-and-Conferences)
 
 ## How can I contribute
 
