@@ -1,6 +1,6 @@
 The following organizations are also looking at AI best practice.
 
-## UK Government
+
 
 ## AI Council
 [AI Council main page](https://www.gov.uk/government/groups/ai-council). The AI Council is a non-statutory expert committee of independent members set up to provide advice to the Government and high-level leadership of the AI ecosystem. The group has published reports on several aspects of the AI ecosystem in the UK. As a whole, the group is focused on very high level guidance and strategy.
