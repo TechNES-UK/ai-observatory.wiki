@@ -6,7 +6,9 @@ Wikipedia provides a [useful overview](https://en.wikipedia.org/wiki/Federated_l
 
 ## Data sharing websites specific to AI
 
-_We need to document websites which facilitate data sharing specifically for AI applications_
+### Trove
+
+[Microsoft Trove](https://www.microsoft.com/en-us/garage/profiles/trove/) was a smartphone app which allowed people to contribute to AI projects by submitting photos for payment that developers could then use to train machine learning models. The app is now retired.
 
 ## Data anonymity and differential privacy
 
