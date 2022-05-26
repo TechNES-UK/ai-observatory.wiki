@@ -1,4 +1,4 @@
-This Wiki's purpose is to assemble material relevant to best practice in AI for Electronic Systems.  It is run by the [TechNeS](https://technes.org.uk) AI best practice work stream.
+This Wiki's purpose is to assemble material relevant to best practice in AI for Electronic Systems.  It is run by the [TechNES](https://technes.org.uk) AI best practice work stream.
 
 ## Overview of Material
 
