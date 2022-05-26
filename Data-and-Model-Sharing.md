@@ -6,6 +6,14 @@ Wikipedia provides a [useful overview](https://en.wikipedia.org/wiki/Federated_l
 
 ## Data sharing websites specific to AI
 
+### Google Dataset Search
+
+[Google Dataset Search](https://datasetsearch.research.google.com/) allows researchers to identify public datasets suitable for machine learning.
+
+### Kaggle
+
+Kaggle provides a [collection of datasets](https://www.kaggle.com/datasets) suitable for machine learning.
+
 ### Trove
 
 [Microsoft Trove](https://www.microsoft.com/en-us/garage/profiles/trove/) was a smartphone app which allowed people to contribute to AI projects by submitting photos for payment that developers could then use to train machine learning models. The app is now retired.
