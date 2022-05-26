@@ -27,3 +27,5 @@ Deep learning is a branch of machine learning techniques that is based on artifi
 ## Multiple GPUs
 
 ## Accelerators
+
+Reference: https://www.kdnuggets.com/2021/11/design-patterns-machine-learning-pipelines.html
