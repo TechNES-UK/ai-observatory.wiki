@@ -11,6 +11,10 @@ The following organizations are also looking at AI best practice.
 ### Center for Data Ethics and Innovation
 [CDEI main page](https://www.gov.uk/government/organisations/centre-for-data-ethics-and-innovation). "To identify the measures needed to make sure the development of AI is safe, ethical and innovative". High level advice and guidance on ethics. 
 
+### Information Commissioner's Office (ICO)
+
+The ICO provides [guidance](https://ico.org.uk/for-organisations/guide-to-data-protection/key-dp-themes/guidance-on-artificial-intelligence-and-data-protection/) on the risks associated with AI and personal information and how to mitigate those risks.
+
 ### UKRI
 [Transforming the world with AI](https://www.ukri.org/wp-content/uploads/2021/02/UKRI-120221-TransformingOurWorldWithAI.pdf). A short pdf (35 pages) detailing a high level view of the current state and future strategy of AI in the UK, from the UKRI. A useful view of where UKRI stands on this as of ~2021. A brief executive summary is available in the document on page 4.
 
