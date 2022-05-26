@@ -13,11 +13,13 @@ This Wiki's purpose is to assemble material relevant to best practice in AI for 
 
 We're really in need of two things: Material and organisation.
 
-If you have useful material to add, look at the [index](https://github.com/TechNES-UK/ai-observatory/wiki/Index) page. If you do add anything, please add a short, succinct description alongside it. Describing what it is, why it is relevant, and any useful details.
+The wiki is formed from a set of pages covering the top level areas of interest.  Each page is then broken into subsections (`##`), and each item of interest is a short subsubsection (`###`), with links to external material and a high level summary of what is contained therein. Please add new subsections and subsubsections as needed.
+
+If  you don't know where something belongs, add it to the [Unsorted](https://github.com/TechNES-UK/ai-observatory/wiki/Unsorted) page.
+
+As the AI Observatory gets bigger, then the top level pages may need splitting.  This should be done in consultation with the Basecamp [AI & ML Work Stream - Best Practice Group](https://3.basecamp.com/4085495/projects/26627775).
 
 Otherwise, the most helpful thing to do will be either:
 * Go through any of the "unorganised" material in the index, and organise it
 * Pick up open tasks at the [tasks](https://github.com/TechNES-UK/ai-observatory/wiki/Tasks) page.
 
-### Adding Pages
-Please avoid adding too many pages initially. I suggest a good rule would be to keep things subdivided on one page until it becomes necessary (e.g. for clarity) to split the material up.  
