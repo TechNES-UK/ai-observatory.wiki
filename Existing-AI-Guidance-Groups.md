@@ -43,3 +43,6 @@ Google provides a [collection of guides](https://developers.google.com/machine-l
 
 ### AI Watch
 [Homepage](https://ai-watch.ec.europa.eu/index_en). EU Observatory on the state of AI in the EU. Very similar to what we're doing here. Not much material at the moment. 
+
+### Ada Lovelace Institute
+The [Ada Lovelace Institute](https://www.adalovelaceinstitute.org/) is an independent research institute established by the [Nuffield Foundation](https://www.nuffieldfoundation.org/) in early 2018, in collaboration with the Alan Turing Institute, the Royal Society, the British Academy, the Royal Statistical Society, the Wellcome Trust, Luminate, techUK and the Nuffield Council on Bioethics. Their a mission to ensure data and AI work for people and society. 
