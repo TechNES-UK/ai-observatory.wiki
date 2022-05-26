@@ -17,12 +17,11 @@ Participants at ICML span a wide range of backgrounds, from academic and industr
 # Industry Conference
 Here are AI conferences that focus on the commercial applications of AI.
 
+- [MLSys](https://mlsys.org/)
+- [HotChips](https://hotchips.org/)
 - The International Conference on AI and Business (ICAIBS) is a conference that focuses on the applications of AI in business. Topics covered in this conference include AI-enabled customer service, AI in marketing and sales, and AI in finance.
 - The IEEE Conference on AI for Business (CAiB) is a conference that covers AI applications in business and industry. Topics covered in this conference include AI in supply chain management, AI in healthcare, and AI in retail. 
-- The Association for the Advancement of Artificial Intelligence (AAAI) Conference On Artificial Intelligence For Business Applications is a conference that focuses on AI applications in business. Topics covered in this conference include enterprise resource planning, CRM, and knowledge management.
 - [World Ai Cannes Festival](https://worldaicannes.com/) helps AI industry professionals meet and shape the future of the field.
-
-
 
 
 References
