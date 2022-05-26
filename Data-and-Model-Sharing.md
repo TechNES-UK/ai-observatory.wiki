@@ -4,9 +4,9 @@ A page to look at work on data and model sharing
 
 Wikipedia provides a [useful overview](https://en.wikipedia.org/wiki/Federated_learning).  The idea is to run machine learning across a network of machines, but with the data staying local to the individual machines.  Thus avoiding issues around bringing data (which may have privacy/security issues) all together on one machine.
 
-## Data sharing websites
+## Data sharing websites specific to AI
 
-_We need to document websites which facilitate data sharing_
+_We need to document websites which facilitate data sharing specifically for AI applications_
 
 ## Data anonymity and differential privacy
 
