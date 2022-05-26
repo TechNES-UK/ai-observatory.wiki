@@ -2,7 +2,8 @@ This Wiki's purpose is to assemble material relevant to best practice in AI for 
 
 ## Overview of Material
 
-
+* [Existing AI Guidance Groups](existing-ai-guidance-groups)
+* [Legal](https://github.com/TechNES-UK/ai-observatory/wiki/Index#legal)
 
 ## How can I contribute
 We're really in need of two things: Material and organisation.
