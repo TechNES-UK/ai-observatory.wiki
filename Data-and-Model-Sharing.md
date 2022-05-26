@@ -6,6 +6,8 @@ Wikipedia provides a [useful overview](https://en.wikipedia.org/wiki/Federated_l
 
 ## Data sharing websites
 
+_We need to document websites which facilitate data sharing_
+
 ## Data anonymity and differential privacy
 
 The problem with data anonymity is that when a database associates multiple factors with an individual, removing the individual's name is not sufficient. Cross-referencing the factors through other databases can usually allow the individual to be identified.  Yet training on multiple factors is valuable.
