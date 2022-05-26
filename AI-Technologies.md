@@ -4,6 +4,8 @@ A page to look at the latest work on AI technologies.
 # AI Taxonomies
 Any discussion or attempts to define AI usually gets you in a rabbit-hole of taxonomy. Instead of entering this rabbit hole, I will list different taxonomies and different categories
 
+A very nice article can be found here: [AI taxonomy](https://www.southampton.ac.uk/~assets/doc/publicpolicy/82043%20A4%20-%20AI%20Taxonomy%20brief_v4_web.pdf?)
+
 ## Task-based Taxonomy
 - Supervised
 - Unsupervised
