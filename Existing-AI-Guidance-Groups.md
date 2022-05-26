@@ -5,9 +5,11 @@ The following organizations are also looking at AI best practice.
 ## AI Council
 [AI Council main page](https://www.gov.uk/government/groups/ai-council). The AI Council is a non-statutory expert committee of independent members set up to provide advice to the Government and high-level leadership of the AI ecosystem. The group has published reports on several aspects of the AI ecosystem in the UK. As a whole, the group is focused on very high level guidance and strategy.
 
-## Office for AI
+## Office for A.
+[Office for AI main page](https://www.gov.uk/government/organisations/office-for-artificial-intelligence). The role of the office for AI is to work with industry, academia and the third sector to coordinate and oversee the implementation of the UK’s AI strategy. Similar to the above, in that it reports and advises on high level guidance and strategy.
 
 ## Center for Data Ethics and Innovation
+[CDEI main page](https://www.gov.uk/government/organisations/centre-for-data-ethics-and-innovation). "To identify the measures needed to make sure the development of AI is safe, ethical and innovative". High level advice and guidance on ethics. 
 
 ## UKRI
 [Transforming the world with AI](https://www.ukri.org/wp-content/uploads/2021/02/UKRI-120221-TransformingOurWorldWithAI.pdf). A short pdf (35 pages) detailing a high level view of the current state and future strategy of AI in the UK, from the UKRI. A useful view of where UKRI stands on this as of ~2021. A brief executive summary is available in the document on page 4.
