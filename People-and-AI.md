@@ -7,14 +7,15 @@ In Lilian Edward's expert opinion report [Regulating Ai in Europe: Four problems
 
 # **News articles**
 
-[Opinions about AI vary depending on countries’ level of economic development](https://www.ipsos.com/en/global-opinions-about-ai-january-2022) 
+* [Opinions about AI vary depending on countries’ level of economic development](https://www.ipsos.com/en/global-opinions-about-ai-january-2022) 
 
-The article published in Harvard Business Review [The Secret to AI Is People](https://hbr.org/2020/08/the-secret-to-ai-is-people)
+* The article published in Harvard Business Review [The Secret to AI Is People](https://hbr.org/2020/08/the-secret-to-ai-is-people)
+
 
 # **Scientific Publications**
 
-[The impact of artificial intelligence on human society and bioethics](https://www.tcmjmed.com/article.asp?issn=1016-3190;year=2020;volume=32;issue=4;spage=339;epage=343;aulast=Tai) This review article by Michael Cheng-Tek Tai summarises main applications of AI and its potential positive and negative impact on society taking bioethics aspects into account.
+* [The impact of artificial intelligence on human society and bioethics](https://www.tcmjmed.com/article.asp?issn=1016-3190;year=2020;volume=32;issue=4;spage=339;epage=343;aulast=Tai) This review article by Michael Cheng-Tek Tai summarises main applications of AI and its potential positive and negative impact on society taking bioethics aspects into account.
 
-[Effects of country and individual factors on public acceptance of artificial intelligence and robotics technologies](https://www.tandfonline.com/doi/full/10.1080/0144929X.2021.1884288) This article shows the factors encouraging people to use and accept AI and helps to understand the opinion of public about the importance of AI and its controversial use.
+* [Effects of country and individual factors on public acceptance of artificial intelligence and robotics technologies](https://www.tandfonline.com/doi/full/10.1080/0144929X.2021.1884288) This article shows the factors encouraging people to use and accept AI and helps to understand the opinion of public about the importance of AI and its controversial use.
 
-[The forthcoming Artificial Intelligence (AI) revolution: Its impact on society and firms](https://www.sciencedirect.com/science/article/pii/S0016328717300046)
+* [The forthcoming Artificial Intelligence (AI) revolution: Its impact on society and firms](https://www.sciencedirect.com/science/article/pii/S0016328717300046)
