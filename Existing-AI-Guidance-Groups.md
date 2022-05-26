@@ -16,7 +16,7 @@ The following organizations are also looking at AI best practice.
 
 [UKRI LinkedIn Post on AI observatory](https://www.linkedin.com/company/uk-research-innovation/?trk=nav_type_overview). A Linkedin Post describing UKRIs intention to launch an online tool to map UK's AI capabilities and bring different parties (academia, industry etc) in contact in the neat future.
 
-## Standard bodies
+## Standards bodies
 
 ### ISO/ANSI
 [ISO Standards on AI](https://www.iso.org/committee/6794475.html). Index page of the ISO standards on Artificial Intelligence. These are standards documents rather than guidance, per se, but there is obviously significant overlap. Note that you currently have to pay a not-insignificant sum of money to fully access these standards. 
