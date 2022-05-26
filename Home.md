@@ -1,7 +1,8 @@
-# FAQ
+This Wiki's purpose is to assemble material relevant to best practice in AI for Electronic Systems.  It is run by the [TechNeS](https://technes.org.uk) AI best practice work stream.
 
-## What is this wiki for
-Assembling material relevant to "best practices" in AI
+## Overview of Material
+
+
 
 ## How can I contribute
 We're really in need of two things: Material and organisation.
@@ -12,5 +13,5 @@ Otherwise, the most helpful thing to do will be either:
 * Go through any of the "unorganised" material in the index, and organise it
 * Pick up open tasks at the [tasks](https://github.com/TechNES-UK/ai-observatory/wiki/Tasks) page.
 
-## Adding Pages
+### Adding Pages
 Please avoid adding too many pages initially. I suggest a good rule would be to keep things subdivided on one page until it becomes necessary (e.g. for clarity) to split the material up.  
