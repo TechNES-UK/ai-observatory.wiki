@@ -28,4 +28,4 @@ The problem with data anonymity is that when a database associates multiple fact
 
 Differential privacy is an approach that allows data sharing, while preserving individual anonymity (see [Wikipedia summary](https://en.wikipedia.org/wiki/Differential_privacy)).  Information is shared about the patterns of groups within the dataset while withholding information about individuals in the dataset.
 
-We quantify the amount of privacy of an individual, but observing what happens to the machine learning when that individual is removed.  Adding noise to the dataset can eliminate the effect of one individual being removed.
+We quantify the amount of privacy of an individual loses when their data is present in the data. When this is known, we can reduce this loss of privacy to a level of our choice by adding a suitable amount of noise to the dataset.
