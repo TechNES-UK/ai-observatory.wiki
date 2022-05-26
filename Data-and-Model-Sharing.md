@@ -1,1 +1,15 @@
 A page to look at work on data and model sharing
+
+## Federated learning
+
+Wikipedia provides a [useful overview](https://en.wikipedia.org/wiki/Federated_learning).  The idea is to run machine learning across a network of machines, but with the data staying local to the individual machines.  Thus avoiding issues around bringing data (which may have privacy/security issues) all together on one machine.
+
+## Data sharing websites
+
+## Data anonymity and differential privacy
+
+The problem with data anonymity is that when a database associates multiple factors with an individual, removing the individual's name is not sufficient. Cross-referencing the factors through other databases can usually allow the individual to be identified.  Yet training on multiple factors is valuable.
+
+Differential privacy is an approach that allows data sharing, while preserving individual anonymity (see [Wikipedia summary](https://en.wikipedia.org/wiki/Differential_privacy)).  Information is shared about the patterns of groups within the dataset while withholding information about individuals in the dataset.
+
+We quantify the amount of privacy of an individual, but observing what happens to the machine learning when that individual is removed.  Adding noise to the dataset can eliminate the effect of one individual being removed.
