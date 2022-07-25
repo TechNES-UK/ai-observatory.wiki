@@ -2,6 +2,15 @@ The following organizations are also looking at AI best practice.
 
 ## UK Government organizations
 
+### Department for Digital, Culture, Media & Sport (DCMS)
+[DBEIS main page](https://www.gov.uk/government/organisations/department-for-digital-culture-media-sport). DCMS (along with DBEIS) is one of the UK govenment departments spearheading the UK's AI strategy.
+
+### Department for Business, Energy & Industrial Strategy (DBEIS)
+[DBEIS main page](https://www.gov.uk/government/organisations/department-for-business-energy-and-industrial-strategy). DBEIS (along with DCMS) is one of the UK govenment departments spearheading the UK's AI strategy.
+
+### Office for AI
+[Office for AI main page](https://www.gov.uk/government/organisations/office-for-artificial-intelligence). The role of the office for AI is to work with industry, academia and the third sector to coordinate and oversee the implementation of the UK’s AI strategy. Similar to the above, in that it reports and advises on high level guidance and strategy.
+
 ### AI Council
 [AI Council main page](https://www.gov.uk/government/groups/ai-council). The AI Council is a non-statutory expert committee of independent members set up to provide advice to the Government and high-level leadership of the AI ecosystem. The group has published reports on several aspects of the AI ecosystem in the UK. As a whole, the group is focused on very high level guidance and strategy.
 
@@ -11,9 +20,6 @@ The following organizations are also looking at AI best practice.
 ### Information Commissioner's Office (ICO)
 
 The ICO provides [guidance](https://ico.org.uk/for-organisations/guide-to-data-protection/key-dp-themes/guidance-on-artificial-intelligence-and-data-protection/) on the risks associated with AI and personal information and how to mitigate those risks.
-
-### Office for AI
-[Office for AI main page](https://www.gov.uk/government/organisations/office-for-artificial-intelligence). The role of the office for AI is to work with industry, academia and the third sector to coordinate and oversee the implementation of the UK’s AI strategy. Similar to the above, in that it reports and advises on high level guidance and strategy.
 
 ### UKRI
 [Transforming the world with AI](https://www.ukri.org/wp-content/uploads/2021/02/UKRI-120221-TransformingOurWorldWithAI.pdf). A short pdf (35 pages) detailing a high level view of the current state and future strategy of AI in the UK, from the UKRI. A useful view of where UKRI stands on this as of ~2021. A brief executive summary is available in the document on page 4.
