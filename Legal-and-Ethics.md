@@ -19,3 +19,6 @@ This is currently a [European Commission Proposal](https://eur-lex.europa.eu/leg
 ### Stanford Encyclopedia of Philosophy
 
 This includes an article on [AI Ethics](https://plato.stanford.edu/entries/ethics-ai/). **Warning:** This is a very scholarly article.
+
+### Ada Lovelace Institute
+[Case study](https://www.adalovelaceinstitute.org/report/algorithmic-impact-assessment-case-study-healthcare/]in Algorithmic Impact Assessments in healthcare. Covers how AI systems can be assessed with impact assessments, and the results thereof. 
