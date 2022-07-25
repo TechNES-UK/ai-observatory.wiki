@@ -4,6 +4,9 @@ In this page several surveys are provided.
 * [Security and Privacy for Artificial Intelligence: Opportunities and Challenges](https://arxiv.org/abs/2102.04661): 
 This survey provides a framework for AI attack techniques and cyber defenses. The demonstration of how attack vectors would exploit vulnerabilities in AI models is explained. It also stresses the importance of understanding adversarial intentions and capabilities, especially current attacks against commercial applications, to design adaptive AI defenses.
 
+* [Review of Artificial Intelligence Adversarial Attack
+and Defense Technologies](https://mdpi-res.com/d_attachment/applsci/applsci-09-00909/article_deploy/applsci-09-00909.pdf) A review on adversarial attacks on AI systems and the (lack of) defenses against such attacks.
+
 
 ## Data anonymity and differential privacy
 
